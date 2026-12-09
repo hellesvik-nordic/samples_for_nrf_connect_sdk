@@ -1,3 +1,6 @@
+# Archived
+This repository has not seen changes in a long time and is therefore archived.
+
 # Samples for the nRF Connect SDK
 Here I will post samples I work on for the nRF Connect SDK.
 They are mostly for my own use, but sometimes I might post them to showcase functionality for DevZone users.
